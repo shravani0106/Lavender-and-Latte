@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        [class*="col-"] {
+            width: 100%;
+        }
+
+        @media only screen and (min-width:600px) {
+            body {
+                background-color: white;
+            }
+            .col-1 { width: 8.33%; }
+            .col-2 { width: 16.66%; }
+            .col-3 { width: 25%; }
+            .col-4 { width: 33.33%; }
+            .col-5 { width: 41.66%; }
+            .col-6 { width: 50%; }
+            .col-7 { width: 58.33%; }
+            .col-8 { width: 66.66%; }
+            .col-9 { width: 75%; }
+            .col-10 { width: 83.33%; }
+            .col-11 { width: 91.66%; }
+            .col-12 { width: 100%; }
+        }
+
+        #header {
+            height: 100px;
+            width: 100%;
+            background-color: rgb(196, 144, 76);
+        }
+
+        .col-1 {
+            float: left;
+            margin-bottom: 10px;
+        }
+
+        .col-8 {
+            height: 80px;
+            float: right;
+            text-align: center;
+            margin-top: 10px;
+        }
+
+        li {
+            display: inline;
+            margin: 5px;
+            text-align: center;
+        }
+
+      a{
+text-decoration: none;
+    color:white;
+  
+    font-size: x-large;
+
+}
+
+        .col-5, .col-4, .col-3 {
+            float: left;
+            padding: 10px;
+        }
+
+        table {
+            width: 100%;
+            margin-top: 10px;
+            text-align: center;
+            border: 1px solid black;
+        }
+
+      
+
+        button {
+            padding: 5px;
+            background-color:red;
+            border: none;
+          
+        }
+
+        input {
+            padding: 5px;
+            margin: 5px;
+            width: 90%;
+        }
+        
+.footer {
+    text-align: center;
+    background-color: rgb(196, 144, 76);
+    height: 70px;
+    color: white;
+    float: inline-end;
+}
+
+        
+    </style>
+</head>
+<body>
+
+<div id="header">
+    <div class="col-1 logo">
+        <img src="logo.png" alt="Website Logo" height="120px">
+    </div>
+    <div class="col-8 menu">
+        <ul>
+            <li><u><a href="home.html">HOME</a></u></li>
+            <li><u><a href="about.html">ABOUT US</a></u></li>
+            <li><u><a href="services.html">SERVICES</a></u></li>
+            <li><u><a href="lavender.html">PRODUCTS</a></u></li>
+            <li><u><a href="contact.html">CONTACT</a></u></li>
+        </ul>
+    </div>
+</div>
+
+<div class="col-5 img2">
+    <img src="bowl1.jpg" width="100%" height="420px" style="border: 1px solid black; margin-right: 5%;">
+</div>
+
+<div class="col-4 img3">
+    <b><h2>Tofu Buddha Bowl with Peanut Sauce</h2></b>
+    <h3>🥗 Packed with seasonal veggies, grains & protein<br>
+🥑 Includes toppings like avocado, seeds & dressings<br>
+🌾 Customizable with rice, quinoa, or leafy base<br>
+🍋 Light, wholesome, and full of flavor<br>
+💚 Perfect for clean eating and balanced meals
+    </h3>
+    <p><b>Price:</b> ₹250-/</p>
+</div>
+
+<div class="col-3">
+    <table>
+        <tr>
+            <th>Order Now</th>
+        </tr>
+        <tr>
+            <td>
+                <form method="GET">
+                    <input type="text" name="name" placeholder="Full Name" required><br>
+                    <input type="mob" name="phone" placeholder="Phone Number" required><br>
+                    <input type="email" name="email" placeholder="Email Address" required><br>
+                    <input type="address" name="address" placeholder=" Address" required><br>
+                    <button type="submit" name="submitted" value="true">Confirm Order</button>
+                </form>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="col-12 footer">
+    @Lavender & Latte All rights reserved.<br>
+    Working Hours: Monday to Saturday: 5:00pm to 12:00am | Sunday: 3:00pm to 10:00pm
+</div>
+
+
+
+</body>
+</html>

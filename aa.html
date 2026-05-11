@@ -1,0 +1,74 @@
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+<style>
+[class*="col-"]{
+    width: 100%;
+}
+
+@media only screen and (min-width:600px) {
+    body {
+        background-color:white;
+    }
+    .col-1 { width: 8.33%; }
+    .col-2 { width: 16.66%; }
+    .col-3 { width: 25%; }
+    .col-4 { width: 33.33%; }
+    .col-5 { width: 41.66%; }
+    .col-6 { width: 50%; }
+    .col-7 { width: 58.33%; }
+    .col-8 { width: 66.66%; }
+    .col-9 { width: 75%; }
+    .col-10 { width: 83.33%; }
+    .col-11 { width: 91.66%; }
+    .col-12 { width: 100%; }
+}
+
+#main{
+    height: 800px;
+    width: 100%;
+    background-color: aqua;
+}
+.filter{
+    height: 800px;
+    background-color: blueviolet;
+    float: left;
+
+}
+.right{
+     height: 800px;
+    background-color: rgb(84, 201, 38);
+    float: right;
+}
+.img1{
+    float: left;
+    background-color: coral;
+    height: 300px;
+    margin: 3%;
+
+}
+.img2{
+    float: right;
+    height: 300px;
+    background-color: crimson;
+    margin: 3%;
+}
+</style>
+    </head>
+    <body>
+        <div id="main">
+            <div class="col-4 filter">
+
+            </div>
+            <div class="col-8 right">
+                <div class="col-5 img1">
+
+                </div>
+                <div class="col-5 img2">
+
+                </div>
+
+            </div>
+        </div>
+    </body>
+</html>

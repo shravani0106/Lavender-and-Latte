@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html>
+    <head>
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<style>
+[class*="col-"]{
+    width: 100%;
+}
+
+@media only screen and (min-width:600px) {
+    body {
+        background-color:white;
+    }
+    .col-1 { width: 8.33%; }
+    .col-2 { width: 16.66%; }
+    .col-3 { width: 25%; }
+    .col-4 { width: 33.33%; }
+    .col-5 { width: 41.66%; }
+    .col-6 { width: 50%; }
+    .col-7 { width: 58.33%; }
+    .col-8 { width: 66.66%; }
+    .col-9 { width: 75%; }
+    .col-10 { width: 83.33%; }
+    .col-11 { width: 91.66%; }
+    .col-12 { width: 100%; }
+}
+
+#header{
+    height: 100px;
+    width: 100%;
+    background-color:rgb(196, 144, 76);
+    
+}
+
+.col-1{
+    float: left;
+    margin-bottom: 10px;
+
+
+}
+
+.col-8{
+   height:80px;
+  float: right;
+  text-align: center;
+  margin-top: 10px;
+
+}
+li{
+  display: inline;
+  margin: 5px;
+  text-align: center;
+}
+a{
+text-decoration: none;
+    color:white;
+  
+    font-size: x-large;
+
+}
+
+.col-9{
+height:auto;
+margin-bottom: 10px;
+width: 100%;
+margin-top: 20px;
+
+}
+
+
+.name
+{
+   color:rgb(23, 24, 24);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    align-items: center;
+    font-size:35px;
+    margin-bottom: 20px;
+}
+
+.para{
+    height: 120px;
+    text-align: justify;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: x-large;
+    color:black ;
+    font-style: italic;
+    
+}
+
+#main{
+    height: 1500px;
+    width: 100%;
+    
+}
+.filter{
+    height: 1500px;
+ background-color: rgb(233, 188, 130);;
+    float: left;
+    margin-bottom: 30px;
+
+}
+
+.right{
+     height: 1500px;
+    
+    float: right;
+}
+.img1{
+    float: left;
+
+    height: 370px;
+    margin: 5%;
+
+}
+.img2{
+    float: right;
+    height: 370px;
+    
+    margin: 5%;
+}
+
+
+.img3{
+    float: left;
+
+    height: 370px;
+    margin: 5%;
+
+}
+.img4{
+    float: right;
+    height: 370px;
+    
+    margin: 5%;
+}
+
+.img5{
+    float: left;
+
+    height: 370px;
+    margin: 5%;
+
+}
+.img6{
+    float: right;
+    height: 370px;
+    
+    margin: 5%;
+}
+.footer {
+    text-align: center;
+    background-color: rgb(196, 144, 76);
+    height: 70px;
+    color: white;
+    float: inline-end;
+}
+
+</style>
+</head>
+
+<body>
+   
+    
+</style>
+
+    </head>
+<body>
+   
+<div id="header">
+    <div class="col-1 logo">
+   <img src="logo.png" alt="Website Logo" height="120px"></div>
+
+   
+    <div class="col-8  menu" >
+<ul>
+<li><u><a href="home.html">HOME</u></a></li>
+<li><u><a href="about.html">ABOUT US</u></a></li>
+<li><u><a href="services.html">SERVICES</u></a></li>
+<li><u><a href="lavender.html">PRODUCTS</u></a></li>
+<li><u><a href="contact.html">CONTACT</u></a></li>
+
+</ul>
+</div>
+</div>
+<br>
+<br>
+
+      <div id="main">
+            <div class="col-2 filter">
+
+        <h1>Filter</h1>
+      
+        
+        <h2>Categories</h2>
+        <p>
+        <input type="checkbox" name="categories"  id="q5" value="categories">Eggless<br>
+        <input type="checkbox" name="categories"  id="q6" value="categories">Gluten-Free<br>
+        <input type="checkbox" name="categories"  id="q7" value="categories">Vegan<br>
+        <input type="checkbox" name="categories"  id="q8" value="categories">Low Sugar<br>
+         </p>
+       
+    <h2>Taste</h2>
+        <p>
+             <input type="checkbox" name="brand"  value="color">Extra Cheesy<br>
+             <input type="checkbox" name="brand"  value="color">Smooth<br>
+             <input type="checkbox" name="brand"  value="color">Nutty<br>
+             <input type="checkbox" name="brand"  value="color">Fruite Base<br>
+             <input type="checkbox" name="brand"  value="color">Creamy<br>
+        </p>
+        <h2>flavors </h2>
+        <p>
+        <input type="checkbox" name="size"  value="size">Classic<br>
+        <input type="checkbox" name="size"  value="size">Chocolate<br>
+        <input type="checkbox" name="size"  value="size">Matcha<br>
+        <input type="checkbox" name="size"  value="size">Biscoff<br>
+        </p>
+
+        
+        <h2> 🌟Customer Ratings</h2>
+        <p>
+       <input type="checkbox" name="material"  value="Customer Ratings">★★★★★ 5 Stars<br>
+       <input type="checkbox" name="material"  value="Customer Ratings">★★★★☆ 4 Stars & Up<br>
+       <input type="checkbox" name="material"  value="Customer Ratings">★★★☆☆ 3 Stars & Up<br>
+       
+        </p>
+
+        <h2>Prize</h2>
+        <p style="font-size:large;">
+        <input type="checkbox" name="Price"  id="q1" value="price">₹149-₹200<br>
+        <input type="checkbox" name="Price"  id="q2" value="price">₹250-₹300<br>
+        <input type="checkbox" name="Price"  id="q3" value="price">₹300-₹350<br>
+        <input type="checkbox" name="Price"  id="q4" value="price">₹350-₹400<br>
+
+    <h2><h2>POPULARITY </h2>
+        <p>
+             <input type="checkbox" name="brand"  value="gender">Best Sellers<br>
+             <input type="checkbox" name="brand"  value="gender">New Arrivals<br>
+             <input type="checkbox" name="brand"  value="gender">Seasonal Specials<br>
+             </p>
+
+             <h2><h2>SERVING STYLE</h2>
+        <p>
+             <input type="checkbox" name="brand"  value=" Material Type ">Glass Jar<br>
+             <input type="checkbox" name="brand"  value=" Material Type ">Bottle<br>
+              <input type="checkbox" name="brand"  value=" Material Type ">On the Rocks<br>
+               <input type="checkbox" name="brand"  value=" Material Type ">With Crushed Ice<br>
+            </p>
+
+
+      </div>
+        
+        <div class="col-10 right">
+    <div class="col-4 img1"><a href="paneer.html">
+        <img src="paneerpizza.webp" width="100%" height="370px" style="border:3px solid black;"></a>
+            <p align="center" style="color: black; font-size: x-large;">
+   Paneer Pizza
+        </p>
+        </a>
+    </div>
+
+
+    <div class="col-4 img2"><a href="pizza1.html">
+        <img src="pizza1.jpg" width="100%" height="370px"style="border:3px solid black;"></a>
+            <p align="center" style="color: black; font-size: x-large;">
+     Neapolitan Pizza
+        </p>
+        </a>
+    </div>
+
+     
+ 
+    <div class="col-4 img3"><a href="pizza2.html">
+       <img src="pizza2.jpg" width="100%" height="370px" style="border:3px solid black;"></a>
+       <p align="center" style="color: black; font-size: x-large;">
+    Chicago Deep Dish Pizza
+        </p>
+        </a>
+    </div>
+
+    <div class="col-4 img4"><a href="pizza3.html">
+        <img src="pizza3.jpg" width="100%" height="370px"style="border:3px solid black;"></a>
+            <p align="center" style="color: black; font-size: x-large;">
+  New York-Style Pizza
+        </p>
+        </a>
+    </div>
+
+
+    <div class="col-4 img5"><a href="bbqpizza.html">
+        <img src="bbqpizza.jpg" width="100%" height="370px" style="border:3px solid black;"></a>
+            <p align="center" style="color: black; font-size: x-large;">
+  BBQ pizza
+        </p>
+        </a>
+    </div>
+
+    <div class="col-4 img6"><a href="veggiepizza.html">
+        <img src="veggiepizza.jpeg" width="100%" height="370px"style="border:3px solid black;"></a>
+            <p align="center" style="color: black; font-size: x-large;">
+Veggie Pizza
+        </p>
+        </a>
+    </div>
+
+
+
+</div>
+ <div class="col-12 footer">
+    @Lavender & Latte All rights reserved.<br>
+    Working Hours: Monday to Saturday: 5:00pm to 12:00am | Sunday: 3:00pm to 10:00pm
+</div>
+
+</body>
+</html>

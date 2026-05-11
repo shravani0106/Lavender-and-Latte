@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+    <title>Form Makingg</title>
+
+    <head>
+            <meta name="viewport" content="width=device-width,initial-scale=1.0">
+     <script>
+        function validate()
+        {
+             //for fullname 
+                    var fullname=document.getElementById("text-id").value;
+                    if(fullname=="")
+                {
+                    alert("Enter your Full Name");
+                    document.getElementById('text-id').focus();
+                    return false;
+        }         
+         var emailid=document.getElementById("emai_id").value;
+            if(emailid=="")
+        {
+            alert("enter your email id");
+            document.getElementById('emai_id').focus();
+            return false;
+        }
+         var atpos=emailid.indexOf("@");
+         var dotpos=emailid.indexOf(".");
+        if(atpos<1||(dotpos-atpos)<2)
+        {
+            alert("enter valid emailid");
+            document.getElementById('emai_id').focus();
+            return false;
+        }
+    
+           var mobileno=document.getElementById("mob").value;
+            if(mobileno=="")
+         {
+            alert("enter your Mobile No");
+            document.getElementById('mob').focus();
+            return false;
+         }
+         if(mobileno.length!=10)
+         {
+            alert("enter 10 digit number");
+            document.getElementById('mob').focus();
+            return false;
+         }
+         if(!(/^\d{10}$/).test(mobileno))
+          {alert("Enter 10 digit mobno");
+                 document.getElementById('mob').focus();
+                return false;
+            }
+         var password=document.getElementById("pass").value;
+            if(password=="")
+         {
+            alert("enter your Password");
+            document.getElementById('pass').focus();
+            return false;
+         }
+         if(password.length<8)
+         {
+            alert("enter min 8 digit pass");
+            document.getElementById('pass').focus();
+            return false;
+         }
+        var pattern=/^(?=.[A-Za-z])(?=.\d)[A-Za-z \d]{6,}$/;
+         if(!pattern.test(password))
+         {
+            alert("enter valid password");
+            document.getElementById('pass').focus();
+            return false;
+         }
+         var address=document.getElementById("adress").value;
+            if(address=="")
+         {
+            alert("enter your Address");
+            document.getElementById('adress').focus();
+            return false;
+         }
+          var DOB=document.getElementById("dob").value;
+            if(DOB=="")
+         {
+            alert("enter your DOB");
+            document.getElementById('dob').focus();
+            return false;
+         }
+         var Bloodgroup=document.getElementById("blood").value;
+            if(Bloodgroup=="")
+         {
+             alert("enter your Blood");
+            document.getElementById('blood').focus();
+            return false;
+         }
+         var gendern=document.getElementsByName("gender");
+         var g1=gendern[0].checked;
+         var g2=gendern[1].checked;
+         if(g1==false&&g2==false)
+         {
+            alert("select gender");
+            return false;
+         }
+        }
+        
+        
